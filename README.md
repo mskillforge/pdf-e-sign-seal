@@ -28,7 +28,7 @@ Image-based seals/signatures are for document marking, internal circulation and 
 
 ## Support
 
-The repo is free and public. If this saved you time, support ongoing maintenance: [Ko-fi shop](https://ko-fi.com/mskillforee). Paid buyers get priority help via GitHub issues.
+The repo is free and public. If this saved you time, grab the paid edition on Ko-fi — same skill, and it funds ongoing maintenance: **[PDF E-Sign & Seal — $9](https://ko-fi.com/s/da24374a03)**. Paid buyers get priority help via GitHub issues.
 
 ## License
 
